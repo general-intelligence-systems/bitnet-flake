@@ -1,0 +1,62 @@
+{
+  "bitnet-large": {
+    "hf_repo": "1bitLLM/bitnet_b1_58-large",
+    "model_name": "bitnet_b1_58-large"
+  },
+  "bitnet-3B": {
+    "hf_repo": "1bitLLM/bitnet_b1_58-3B",
+    "model_name": "bitnet_b1_58-3B"
+  },
+  "llama3-8B-1_58": {
+    "hf_repo": "HF1BitLLM/Llama3-8B-1.58-100B-tokens",
+    "model_name": "Llama3-8B-1.58-100B-tokens"
+  },
+  "bitnet-2B-4T": {
+    "hf_repo": "microsoft/BitNet-b1.58-2B-4T",
+    "model_name": "BitNet-b1.58-2B-4T"
+  },
+  "falcon3-1B-instruct": {
+    "hf_repo": "tiiuae/Falcon3-1B-Instruct-1.58bit",
+    "model_name": "Falcon3-1B-Instruct-1.58bit"
+  },
+  "falcon3-3B-instruct": {
+    "hf_repo": "tiiuae/Falcon3-3B-Instruct-1.58bit",
+    "model_name": "Falcon3-3B-Instruct-1.58bit"
+  },
+  "falcon3-3B": {
+    "hf_repo": "tiiuae/Falcon3-3B-1.58bit",
+    "model_name": "Falcon3-3B-1.58bit"
+  },
+  "falcon3-7B-instruct": {
+    "hf_repo": "tiiuae/Falcon3-7B-Instruct-1.58bit",
+    "model_name": "Falcon3-7B-Instruct-1.58bit"
+  },
+  "falcon3-7B": {
+    "hf_repo": "tiiuae/Falcon3-7B-1.58bit",
+    "model_name": "Falcon3-7B-1.58bit"
+  },
+  "falcon3-10B-instruct": {
+    "hf_repo": "tiiuae/Falcon3-10B-Instruct-1.58bit",
+    "model_name": "Falcon3-10B-Instruct-1.58bit"
+  },
+  "falcon3-10B": {
+    "hf_repo": "tiiuae/Falcon3-10B-1.58bit",
+    "model_name": "Falcon3-10B-1.58bit"
+  },
+  "falcon-e-1B-instruct": {
+    "hf_repo": "tiiuae/Falcon-E-1B-Instruct",
+    "model_name": "Falcon-E-1B-Instruct"
+  },
+  "falcon-e-1B-base": {
+    "hf_repo": "tiiuae/Falcon-E-1B-Base",
+    "model_name": "Falcon-E-1B-Base"
+  },
+  "falcon-e-3B-instruct": {
+    "hf_repo": "tiiuae/Falcon-E-3B-Instruct",
+    "model_name": "Falcon-E-3B-Instruct"
+  },
+  "falcon-e-3B-base": {
+    "hf_repo": "tiiuae/Falcon-E-3B-Base",
+    "model_name": "Falcon-E-3B-Base"
+  }
+}

@@ -1,0 +1,30 @@
+#!/usr/bin/env bash
+set -euo pipefail
+
+SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
+FLAKE_DIR="$(cd "${SCRIPT_DIR}/.." && pwd)"
+
+# Parse model names directly from models.json (the source of truth for the flake)
+models=$(grep -E '"[^"]+": \{' "${FLAKE_DIR}/models.json" | grep -o '"[^"]*"' | tr -d '"' | sort)
+
+if [ $# -eq 0 ]; then
+  echo "Available models:"
+  echo ""
+  echo "${models}" | while read -r name; do
+    echo "  ${name}"
+  done
+  echo ""
+  echo "Usage: $0 <model-name> [extra-args...]"
+  exit 0
+fi
+
+model="$1"
+shift
+
+if ! echo "${models}" | grep -qx "${model}"; then
+  echo "Error: unknown model '${model}'" >&2
+  echo "Run '$0' with no arguments to see available models." >&2
+  exit 1
+fi
+
+exec nix run "${FLAKE_DIR}#${model}" -- "$@"

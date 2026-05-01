@@ -1,5 +1,7 @@
 # bitnet-flake
 
+[![Ask DeepWiki](https://deepwiki.com/badge.svg)](https://deepwiki.com/general-intelligence-systems/bitnet-flake)
+
 Nix flake for running Microsoft BitNet 1-bit LLM inference via [bitnet.cpp](https://github.com/microsoft/BitNet).
 
 ## Quick start
